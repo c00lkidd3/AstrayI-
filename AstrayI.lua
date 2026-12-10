@@ -1,3 +1,6 @@
+- optimized 
+
+
 local lILoOi01LOIil1=(getfenv and getfenv(1)) or _ENV or _G
 local j1iOLioOiiiiij,lI1lI0o0OO=string.byte,string.char
 local function lijOOOlj110oji(I1oIiollooIl,iLj0L100jo0)
